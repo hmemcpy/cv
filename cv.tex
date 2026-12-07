@@ -51,8 +51,9 @@
 
 % --------------------TITLE-------------
 \par{\centering
-		{\Huge \textsc{Igal Tabachnik}
-	}\bigskip\par}
+		{\Huge \textsc{Igal Tabachnik}\\[0.25em]}
+		{\large\itshape Software Engineer \textperiodcentered\ Systems, Developer Tools \& AI}
+	\medskip\par}
 
 \hrule
 \vspace{0.5em}
@@ -68,36 +69,37 @@
 
 \section{Summary}
 \begin{tabular}{p{0.9\textwidth}}
- I am a senior backend/platform engineer with 20+ years of experience building backend systems, infrastructure, and developer tools.\\\\
+ I'm a software engineer based in Israel with over 20 years of professional experience across developer tooling, build systems, compiler and IDE plugins, and backend engineering.\\\\
 
- I contribute to open source, speak at conferences, and occasionally organize meetups. Helping others become unstuck is an important part of my work - through mentorship, sharing knowledge, and working through problems together.\\\\
+ My current focus is AI-native engineering --- using coding agents to iterate fast without breaking things. Even as most code is written by machines, engineering values matter more than ever: correctness, owning what we ship, and making sure things work end-to-end.\\\\
 
- My background is in statically typed languages, especially Scala and Rust, with an emphasis on functional programming. My current focus is AI-native engineering: helping teams adopt AI and evolve how they build, test, and maintain software.
+ I'm an open-source contributor, occasional organizer, and speaker at conferences and local meetups. I love mentoring, teaching, and helping others become ``unstuck''.
 \end{tabular}
 
-\section{Work Experience \hfill{\normalfont\footnotesize\itshape (full details on LinkedIn)}}
+\section[Work Experience]{Work Experience \hfill{\normalfont\footnotesize\itshape (full details on LinkedIn)}}
 \begin{longtable}{r|p{0.72\textwidth}}
 
   \textsc{Jan 2025--May 2026} & \job{Founding Engineer}{EurekaLabs}, Israel \\(1 year, 5 months)
-    &Led development of low-level core features in an Ethereum block builder written in Rust and maintained compatibility with Reth changes and Ethereum protocol updates.\\&\\
-    &Introduced agentic engineering practices to the team, with an emphasis on prompt engineering and skills for coding agents.
-    \sotagrow{rust,ethereum,ai-engineering,agentic-workflows}\sep
+    &First hire, building an Ethereum block builder in Rust: led development of core low-level features and kept the codebase compatible with upstream Reth changes and Ethereum protocol upgrades.\\&\\
+    &Brought coding agents into the team's daily workflow, building custom skills, harnesses, and verification checks as we adapted to the new paradigm in engineering.
+    \sotagrow{rust,ethereum,reth,ai-engineering,coding-agents}\sep
 
   \textsc{Apr 2020--Mar 2024} & \job{Founding Engineer and Tech Lead}{Unit}, Israel \\(4 years)
-    &First employee at Unit. Helped build the engineering team and core backend platform from the ground up.\\&\\
-    &Designed and implemented core backend infrastructure: data access, wire protocols, service architecture, distributed calls, domain models, and testing infrastructure.\\&\\
-    &Implemented payment-protocol services and APIs end-to-end, including ACH, wires, cards, and related banking workflows.\\&\\
-    &A large part of my role was helping engineers become effective in a purely functional Scala/ZIO codebase, from onboarding and one-on-one mentorship to debugging support, workshops, and engineering guidelines.
+    &First employee at Unit. Helped build the engineering team and platform from scratch, wearing many hats across teams as the company grew.\\&\\
+    &Designed and built the core Scala/ZIO plumbing from day one: data access, wire protocols, service architecture, distributed calls, domain models, and testing setup.\\&\\
+    &Shipped payment services and APIs end-to-end across ACH, wires, cards, and banking workflows.\\&\\
+    &Go-to engineer across teams for mentorship, onboarding, troubleshooting, design and implementation reviews, and general advice --- running workshops, building internal tools, and helping engineers understand why we built things that way.
     \sotagrow{scala,zio,postgres,payment-protocols,aws}\sep
 
   \textsc{Jun 2016--Aug 2019} & \job{Senior Software Engineer}{Wix.com}, Israel \\(3 years, 3 months)
-    &Worked on the migration to \textit{Bazel} in the build infrastructure team: added Scala support, contributed fixes to the \textit{Bazel IntelliJ plugin} (developed by Google), and built internal tools for Wix-specific build and IDE workflows.\sotagrow{scala,bazel,intellij-sdk}
+    &Worked on the \textit{Bazel} migration in the CI (later DevEx) team: added Scala support, contributed fixes to Google's \textit{Bazel IntelliJ plugin}, and built internal build and IDE tools. Started an internal FP group (100+ developers) and helped organize \textit{Scalape\~no}.
+    \sotagrow{scala,bazel,intellij-sdk}
 \end{longtable}
 
 \newpage
 \begingroup
 \titlespacing{\section}{0pt}{1.4em}{6pt}
-\section{Earlier Experience \hfill{\normalfont\footnotesize\itshape (full details on LinkedIn)}}
+\section[Earlier Experience]{Earlier Experience \hfill{\normalfont\footnotesize\itshape (full details on LinkedIn)}}
 \begin{longtable}{@{}p{0.20\textwidth}|p{0.29\textwidth}|p{0.43\textwidth}@{}}
   \textsc{Jul 2015--May 2016} & \textbf{Software Developer}\newline Particular Software
     &Built distributed .NET messaging infrastructure and developer-facing APIs for NServiceBus and the Particular Platform.
@@ -122,27 +124,30 @@
 \renewcommand{\arraystretch}{1.12}
 \section{Technical Profile}
 \begin{tabular}{rl}
-  \textsc{Expertise:}& Backend engineering, distributed systems, microservices,\\
-  &concurrency, functional programming, developer tools\\
-  \textsc{Practices:}& SOLID, DDD, CQRS, TDD, property-based testing, E2E testing\\
+  \textsc{Expertise:}& Distributed systems, backend and platform engineering, concurrency,\\
+  &functional programming, developer tools, AI-native workflows\\
+  \textsc{Practices:}& Domain modeling, API and protocol design, property-based and E2E testing,\\
+  &agent-assisted development\\
   \textsc{Languages:}& Scala, Rust, Haskell, C\#, Java, TypeScript, Python\\
-  \textsc{Libraries and runtimes:}& ZIO, Typelevel libraries, Tokio, JVM/CLR internals\\
+  \textsc{Libraries and runtimes:}& ZIO, Typelevel libraries, Reth, Tokio, JVM/CLR internals\\
   \textsc{Infrastructure:}& Kubernetes, PostgreSQL, Kafka, ZeroMQ, AWS\\
-  \textsc{Tooling:}& Bazel, compiler/IDE plugins, SDKs, production debugging\\
+  \textsc{Tooling:}& Bazel, compiler/IDE plugins, SDKs, production debugging,\\
+  &coding agents and harnesses\\
 \end{tabular}
 
 \section{Open Source}
 \begin{tabular}{r p{0.75\textwidth}}
   \textsc{Tools and Libraries:}& ZIO and Scala ecosystem:\\
-  &\faGithub{} \href{https://github.com/zio/zio-intellij}{zio-intellij}: IntelliJ IDEA plugin for the ZIO library ecosystem.\\
+  &\faGithub{} \href{https://github.com/zio/zio-intellij}{zio-intellij}: Creator of the IntelliJ IDEA plugin for the ZIO library ecosystem.\\
   &\faGithub{} \href{https://github.com/hmemcpy/zio-clippy}{zio-clippy}: Scala compiler plugin that improves ZIO type-mismatch errors.\\[0.35em]
   \textsc{Book:}& \faGithub{} \href{https://github.com/hmemcpy/milewski-ctfp-pdf}{Category Theory for Programmers} by Bartosz Milewski:\\
-  &\LaTeX{} source and build tools for PDF and print editions of the book.\\[0.35em]
-  \textsc{Contributions:}& Bug fixes and feature contributions to the IntelliJ Scala plugin, Typelevel libraries, Zed, Bazel and more.
+  &\LaTeX{} source and build tools for the PDF and \href{https://www.blurb.com/b/9621951-category-theory-for-programmers-new-edition-hardco}{hardcover print} editions of the book.\\[0.35em]
+  \textsc{Contributions:}& Bug fixes and feature contributions to the IntelliJ Scala plugin, Typelevel libraries, Zed, Bazel, and more.
 \end{tabular}
 
-\section{Selected Talks}
+\section{Speaking}
 \begin{tabular}{rl}
+  \textsc{Podcast:}&\faMicrophone{} \href{https://rustacean-station.org/episode/eli-shalom-and-igal-tabachnik/}{Rust at Work} (Rustacean Station, with Eli Shalom, 2025)\\[0.35em]
   \textsc{Talks:}&\faYoutubePlay{} \href{https://www.youtube.com/watch?v=eILoMm9t4rI}{The Business of Scala} (Scala Matters Meetup, HiBob, 2023)\\
   &\faYoutubePlay{} \href{https://www.youtube.com/watch?v=qBmZJwmd0CA}{Everything you (didn't) want to know about implicits (Hebrew)} (Unit Engineering, 2022)\\
   &\faYoutubePlay{} \href{https://www.youtube.com/watch?v=N6ZJwnvTjLA}{Zero to FP (Hebrew)} (Underscore Meetup, 2018)\\
